@@ -1,3 +1,4 @@
+# OpenStax Kinetic Research Documentation
 * [OpenStax Kinetic][home]
 * [FAQs][FAQs]
 * [Research Ideas Template][ideas template]
