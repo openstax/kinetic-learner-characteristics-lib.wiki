@@ -1,4 +1,4 @@
-# [OpenStax Kinetic][home]
+* [OpenStax Kinetic][home]
 * [FAQs][FAQs]
 * [Research Ideas Template][ideas template]
 * [Integration with Qualtrics][qualtrics]
