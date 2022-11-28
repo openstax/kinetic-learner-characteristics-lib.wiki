@@ -35,7 +35,7 @@ This is only visible to the researcher and can be as technical as you like (with
 
 [YOUR RESEARCHER-FACING TITLE]
 
-### Study descriptions
+## Study descriptions
 The Kinetic system uses two different study descriptions, as well as a description of learner benefits, to provide different depths of information to learners interested in the study. All three descriptions will be shown to learners.
 The primary purpose of your descriptions is to attract learners to your study.
 
@@ -52,8 +52,8 @@ Example 1: “Try highlighting when you read in this study! Online highlighting 
 Example 2: “This is a 10-question quiz about your persistence and dedication to meeting long-term goals. After you take the quiz, you’ll receive your score, as well as suggestions for how to improve your ability to stick with your goals.”
 [YOUR LONG DESCRIPTION]
 
-### Learner benefits description
-Please describe how participating in your study will benefit learners. In other words, what value are you providing learners? What's in it for them?
+## Learner benefits description
+* Please describe how participating in your study will benefit learners. In other words, what value are you providing learners? What's in it for them?
 Learners generally prefer practical feedback that they can use in their lives (e.g., learn more about themselves or how to improve their study behaviors or academic performance, etc.), especially feedback that is personalized based on their responses to your study.
 If feedback would not be feasible to provide, please add a final block to your study that contains a general "de-brief" of the constructs you were assessing in your study.
 This information will be displayed when students click to see more information about your study. Please make this description 170 characters or less.
@@ -61,7 +61,7 @@ Example 1: “You’ll receive your scores on seven different “themes” of yo
 Example 2: “You will be contributing to learning science and education research that will help researchers better understand how learners study in a post-pandemic world.”
 [LEARNER BENEFITS]
 
-### Study topic
+## Study topic
 What general domain(s) does the study relate to? (E.g., personality, learning, memory, careers, knowledge, biology.) This information will help us categorize your study in Kinetic.
 [STUDY TOPIC(S)]
 
@@ -75,6 +75,8 @@ Please describe how and why this study will contribute to learning science and a
 ### Scientific hypothesis/problem statement
 Please state your hypothesis and/or problem statement. Max word count: 100 words.
 [YOUR HYPOTHESIS/PROBLEM STATEMENT]
+
+## Participants
 
 ### How many learners need to participate? 
 Please share the findings from a power analysis to estimate the sample size needed for the study. ([G*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower.html) is a popular and free tool for calculating statistical power.)
@@ -96,7 +98,8 @@ If you are considering including psychological learner characteristics (e.g., se
 Please do not include any of these measures in your own study (you can merge our learner characteristics data with your own data set on Kinetic when you analyze your data).
 
 If your proposed measures include commonly used learner characteristics that are not already in our library, please contact us at kinetic@openstax.org. We may be able to add the relevant measure to our learner characteristics library.
-Please state the measures you intend to use and provide citations:
+
+* Please state the measures you intend to use and provide citations:
 [MEASURES AND CITATIONS]
 
 ### What task(s) will the learners work on?
