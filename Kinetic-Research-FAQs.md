@@ -4,7 +4,7 @@ Kinetic is OpenStax’s new research platform. It provides a way for researchers
 ## What can Kinetic do for me (or my lab) that I can’t do with my existing research workflows?
 In addition to offering a new way to recruit diverse pools of participants, Kinetic has several other advantages:
 It is affiliated with Rice University and OpenStax, both trusted organizations, and students are likely to be familiar with one or both.
-With its initial rollout in Fall 2022, Kinetic will provide a way to analyze fully identified data securely, while returning only aggregated results back to the researchers, via the use of privacy preserving data enclaves.
+With its initial rollout in Fall 2022, Kinetic will provide a way to analyze fully identified data securely, while returning only aggregated results back to the researchers, via the use of privacy-preserving data enclaves.
 Kinetic is building a library of measures of learner characteristics (e.g., Demographics, personality, self-efficacy) for researchers to use in their research (e.g., as a focal variable, as a control variable, as a way to further describe the research sample).
 Researchers will be able to run posthoc data mining studies as well as experimental research on Kinetic.
 
@@ -26,9 +26,10 @@ Although your data will be available from within Qualtrics as they would be in a
 Over time, we will be implementing data enclaves that will allow researchers to send in their analysis scripts in “containers” that will connect with the Qualtrics database to analyze fully identified data without direct access to it. These enclaves will also create opportunities to merge learner behavior data on OpenStax with all measures available within Kinetic.
 
 ## What other participant data can I use from Kinetic?
-Currently, any of the measures of learner characteristics in our Kinetic “library” will be available to you for use in your research (e.g., as a focal variable, as a control variable, as a way to further describe the research sample). These measures include demographic traits, as well as popular psychological constructs such as the Big Five personality traits, RIASEC vocational interests, grit. A full list can be found [here](https://docs.google.com/document/u/1/d/1XZu5ba5JOdmcXYA6CXICBjx6xqPZ9Q9J8Z1lBFx3La8/edit).
+Currently, any of the measures of learner characteristics in our Kinetic “library” will be available to you for use in your research (e.g., as a focal variable, as a control variable, and as a way to further describe the research sample). These measures include demographic traits, as well as popular psychological constructs such as the Big Five personality traits, RIASEC vocational interests, and grit. A full list can be found [here](https://docs.google.com/document/u/1/d/1XZu5ba5JOdmcXYA6CXICBjx6xqPZ9Q9J8Z1lBFx3La8/edit).
 Note that not all participants in your study might have completed all the learner characteristics measures you want to add to your analysis (with the exception of demographic data, which is already a required survey). Therefore, your sample size might decrease if these data are required for your analyses.  
-In the future, we will develop a process where you may request to use data from other researchers’ investigations that are collected on Kinetic and beyond the scope of Kinetic’s learner characteristics measures. Stay tuned! 
-How do I merge other studies’ data with my own analyses?
-All participants in Kinetic are assigned a unique, anonymized research ID (alphanumeric string) that will be consistent across all studies they complete. You will use this variable (research_id) as a “key” to connect multiple data tables. 
-We are currently building out documentation to guide your analyses of data collected on Kinetic. If you need help combining studies for analyses, please let us know and we will provide 1-1 guidance.
+In the future, we will develop a process where you may request to use data from other researchers’ investigations that are collected on Kinetic and beyond the scope of Kinetic learner characteristics measures. Stay tuned! 
+
+## How do I merge other studies’ data with my own analyses?
+All participants in Kinetic are assigned a unique, anonymized research ID (an alphanumeric string) that will be consistent across all studies they complete. You will use this variable (research_id) as a “key” to connect multiple data tables. 
+We are currently building out the documentation to guide your analyses of data collected on Kinetic. If you need help combining studies for analyses, please let us know and we will provide 1-1 guidance.
