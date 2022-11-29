@@ -73,7 +73,7 @@ Select “Rich Content Editor” and click on the icon highlighted with a circle
 
 At the bottom of the text, add the following code: 
 
-<iframe width="720"  src="https://docs.google.com/document/d/13EcFwMDaNAJjS6E2KTJfu8STkoLvD8QX/edit;embedded=true" height="420"></iframe>
+`<iframe width="720"  src="https://docs.google.com/document/d/13EcFwMDaNAJjS6E2KTJfu8STkoLvD8QX/edit;embedded=true" height="420"></iframe>`
 
 
 Now your survey question should look something like this:
@@ -129,7 +129,7 @@ Make the following changes to your “Branch on Successful Authentication” blo
 Below the “Branch on Successful Authentication” select “Embedded Data” and make the following changes:	
 Click “Add a New Field” and select “Create New Field or Choose From Dropdown” and type in each of the following fields (followed by “Add a New Field”): 
 research_id (collects the visitor’s research ID)
-return_to_url: ${e://Field/return_to_url}?consent=${e://Field/consent} (sends the visitor back to Kinetic, along with information on whether they consented)
+return_to_url:` ${e://Field/return_to_url}?consent=${e://Field/consent}` (sends the visitor back to Kinetic, along with information on whether they consented)
 is_testing (this indicates whether the visit is from the staging server)
 consent (whether the participant consented)
 
